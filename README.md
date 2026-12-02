@@ -56,9 +56,9 @@ Currently Exploring
 
 Connect with Me
 
-- Email: "habibi.dev@gmail.com" (mailto:habibi.dev@gmail.com)
-- LinkedIn: "linkedin.com/in/habibi-dev" (https://www.linkedin.com/in/habibi-dev/)
-- Telegram: "@habibi_dev" (https://t.me/habibi_dev)
+- Email: habibi.dev@gmail.com
+- LinkedIn: https://www.linkedin.com/in/habibi-dev/
+- Telegram: https://t.me/habibi_dev
 
 ---
 
